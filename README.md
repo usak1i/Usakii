@@ -4,10 +4,6 @@ I am a NYCU CS Master student with a strong interest in cybersecurity, CTF, soft
 
 ---
 
-### Open Source Contribution: [Grid.js](https://github.com/grid-js/gridjs) (Testing)
-* Contributed to the renowned open-source project **Grid.js** by designing and writing robust **End-to-End (E2E) and Unit tests**.
-* Leveraged modern testing tools to ensure code quality and prevent regressions in core functionalities.
-
 ### Cybersecurity Research & CTFs
 * Actively participate in online **CTF (Capture The Flag)** competitions to continuously hone my skills in program security and network attack/defense practices.
 
