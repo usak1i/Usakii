@@ -7,6 +7,9 @@ I am a NYCU CS Master student with a strong interest in cybersecurity, CTF, soft
 ### Cybersecurity Research & CTFs
 * Actively participate in online **CTF (Capture The Flag)** competitions to continuously hone my skills in program security and network attack/defense practices.
 
+* My CVE:
+    * CVE-2026-110714
+
 ---
 
 ### Academic Background
@@ -15,4 +18,3 @@ I am a NYCU CS Master student with a strong interest in cybersecurity, CTF, soft
 ---
 
 
-⭐️ *Always open to discussing software testing, security, or open-source collaborations!*
